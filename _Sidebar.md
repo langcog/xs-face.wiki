@@ -1,1 +1,1 @@
-Paper available [here](https://psyarxiv.com/th92b)
+Preprint available [here](https://psyarxiv.com/th92b)
