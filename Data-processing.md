@@ -1,3 +1,6 @@
+1. Move headcam data to Sherlock
+2. adsf
+
 ## Move data from source to Sherlock
 
 To move data from the langcog server to Sherlock, use the following rsync command on the langcog server:
