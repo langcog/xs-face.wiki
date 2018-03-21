@@ -1,6 +1,12 @@
 ## Move data from source to Sherlock
 
-If the data is stored on your local computer, use Globus (the third option on [this](http://sherlock.stanford.edu/mediawiki/index.php/DTN) page). If the data is stored on the langcog server, use SCP or rsync (more on this later). Using globus, the videos are automatically put in $SCRATCH, but as this filesystem is not backed up / purged every 6 months, they should be moved to $PI_HOME. Currently, this is where they live, in the xs-face directory. 
+To move data from the langcog server to Sherlock, use the following rsync command on the langcog server:
+
+`rsync -avP [source dir] [SUNet ID]@login.sherlock.stanford.edu:[destination dir] &`
+
+You can also run scp on Sherlock and pull the files from langcog server if there aren't that many. Rsync is preferred for large amounts of data however, as it is able to deal with closed connections better (it only transfers the deltas between the two filesystems.
+
+Another option is Globus, which may be used if the data is stored on your local machine. However, as these filesystems are not backed up / purged every 6 months, they should eventually be moved to $PI_HOME if possible. More info on the available filesystems on Sherlock [here](http://sherlock.stanford.edu/mediawiki/index.php/DataStorage): 
 
 ## Run Face Detectors
 
