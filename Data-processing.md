@@ -1,5 +1,10 @@
-1. Move headcam data to Sherlock
-2. adsf
+1. Move headcam videos to Sherlock
+2. Extract frames from videos
+3. Rotate extracted frames
+4. Run MTCNN on rotated extracted frames
+5. Run OpenPose on original videos (pass in `rotate=180` option)
+6. Convert OpenPose JSON output to CSV format
+7. Push to Git
 
 ## Move data from source to Sherlock
 
@@ -12,6 +17,10 @@ You can also run scp on Sherlock and pull the files from langcog server. Rsync i
 Another option is Globus, which may be used if the data is stored on your local machine. 
 
 All data should be transferred to the $SCRATCH or $PI_SCRATCH filesystems, as they have a capacity of 20TB and 30TB, respectively. However, as these filesystems are not backed up / purged every 6 months, they should eventually be moved to $PI_HOME if possible. More info on the available filesystems on Sherlock [here](http://sherlock.stanford.edu/mediawiki/index.php/DataStorage).
+
+## Extract frames from videos
+
+
 
 ## Run Face Detectors
 
