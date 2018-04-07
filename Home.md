@@ -21,14 +21,18 @@
 * test: # rows == # frames
 * data folder
 
-6. Merge data?
+6. Ground truth
+* scripts to get ground truth
+* data folder
+
+7. Merge data?
 * combine into giant csv
 * other sanity checks
 * all data goes here?
 
-7. Preliminary Analyses
+8. Preliminary Analyses
 * rmd 
 * use data in step 6
 
-8. Writeup 
+9. Writeup 
 * use data in step 6
